@@ -4,7 +4,7 @@ import Login from "./pages/Login.jsx";
 import Register from "./pages/Register.jsx";
 import Dashboard from "./pages/Dashboard.jsx";
 import Users from "./pages/Users.jsx";
-import Tables from "./pages/Tables.jsx";
+import RelesPermission from "./pages/RelesPermission.jsx";
 
 
 function Home() {
@@ -20,7 +20,7 @@ export default function AppRouter() {
         <Route path="/register" element={<Register />} />
         <Route path="/dashboard" element={<Dashboard />} />
         <Route path="/users" element={<Users />} />
-        <Route path="/tables" element={<Tables />} />
+        <Route path="/roles-permission" element={<RelesPermission />} />
       </Routes>
     </BrowserRouter>
   );

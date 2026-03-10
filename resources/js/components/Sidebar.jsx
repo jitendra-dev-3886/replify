@@ -102,7 +102,7 @@ export default function Sidebar({
 
             {/* Cards */}
             <li className="relative px-6 py-3">
-              <NavLink to="/cards" className={navLinkClass}>
+              <NavLink to="/roles-permission" className={navLinkClass}>
                 <svg
                   className="w-5 h-5"
                   aria-hidden="true"
@@ -115,30 +115,9 @@ export default function Sidebar({
                 >
                   <path d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
                 </svg>
-                <span className="ml-4">Roles</span>
+                <span className="ml-4">Roles & Permission</span>
               </NavLink>
             </li>
-
-            {/* Charts */}
-            <li className="relative px-6 py-3">
-              <NavLink to="/charts" className={navLinkClass}>
-                <svg
-                  className="w-5 h-5"
-                  aria-hidden="true"
-                  fill="none"
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth="2"
-                  viewBox="0 0 24 24"
-                  stroke="currentColor"
-                >
-                  <path d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z" />
-                  <path d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z" />
-                </svg>
-                <span className="ml-4">Permissions</span>
-              </NavLink>
-            </li>
-
             {/* Buttons */}
             <li className="relative px-6 py-3">
               <NavLink to="/buttons" className={navLinkClass}>
